@@ -1,0 +1,345 @@
+<div
+    class="h-14 fixed top-0 left-0 right-0
+           md:left-56
+           z-40
+           px-4
+           flex items-center gap-3
+           bg-[#111111]
+           border-b border-white/5"
+>
+
+    <div class="md:hidden flex shrink-0  w-20">
+        <svg
+            class="w-full h-8"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 500 150"
+        >
+            <defs>
+                <linearGradient
+                    id="mobileQuizzyGradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="0%"
+                >
+                    <stop offset="0%" stop-color="#5813C1" />
+                    <stop offset="100%" stop-color="#C45037" />
+                </linearGradient>
+            </defs>
+
+            <text
+                x="200"
+                y="110"
+                text-anchor="middle"
+                fill="url(#mobileQuizzyGradient)"
+                font-family="Arial, sans-serif"
+                font-size="100"
+                font-weight="800"
+            >
+                Quizzy
+            </text>
+        </svg>
+    </div>
+
+
+    <!-- SEARCH -->
+    <div class="flex-1 min-w-0">
+
+        <div
+            class="border border-white/10
+                   focus-within:border-purple-500
+                   transition
+                   h-8
+                   flex items-center
+                   gap-2
+                   px-3
+                   rounded-lg
+                   bg-[#191919]"
+        >
+
+            <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.8"
+                stroke="currentColor"
+                class="w-4 h-4 text-gray-500 shrink-0"
+            >
+
+                <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m21 21-4.35-4.35m0 0A7.5 7.5 0 1 0 6.05 6.05a7.5 7.5 0 0 0 10.6 10.6Z"
+                />
+
+            </svg>
+
+            <input
+                type="text"
+                placeholder="Search"
+                class="w-full min-w-0 bg-transparent outline-none text-xs placeholder:text-gray-500"
+            >
+
+        </div>
+
+    </div>
+
+
+    <!-- CREATE QUIZ - DESKTOP -->
+    <button
+        class="hidden shrink-0 md:flex items-center gap-2 px-3 py-1
+               font-medium rounded-lg
+               border border-white/10
+               hover:border-purple-800
+               text-xs text-white
+               hover:bg-white/5
+               transition cursor-pointer"
+    >
+
+        <span class="text-base">+</span>
+
+        Create Quiz
+
+    </button>
+
+
+    <!-- HAMBURGER - MOBILE -->
+    <button
+        id="menu-btn"
+        class="md:hidden shrink-0"
+    >
+
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-8 h-8 text-white"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+        >
+
+            <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+            />
+
+        </svg>
+
+    </button>
+
+    <div id="mobile-menu"
+     class="hidden z-50 font-medium fixed top-14 right-0 w-full bg-gray-950 text-white">
+    
+     <li>
+
+                <a
+                    href="/index.html"
+                    class="flex items-center gap-3
+                    px-3 py-2 rounded-md
+                    text-gray-400
+                    hover:bg-purple-600
+                    hover:text-white
+                    transition
+                    text-sm"
+                >
+
+                    <img
+                        src="/assets/Dashboard-assets/people.png"
+                        alt=""
+                        class="w-4 h-4"
+                    >
+
+                    <span>
+                        Home
+                    </span>
+
+                </a>
+
+            </li>
+
+            
+     <li>
+
+                <a
+                    href="/index.html"
+                    class="flex items-center gap-3
+                    px-3 py-2 rounded-md
+                    text-gray-400
+                    hover:bg-purple-600
+                    hover:text-white
+                    transition
+                    text-sm"
+                >
+
+                    <img
+                        src="/assets/Dashboard-assets/dashboard-icon.png"
+                        alt=""
+                        class="w-4 h-4"
+                    >
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+            </li>
+
+
+
+            <li>
+
+                <a
+                    href="#"
+                    class="flex items-center gap-3
+                    px-3 py-2 rounded-md
+                    text-gray-400
+                    hover:bg-purple-600
+                    hover:text-white
+                    transition
+                    text-sm"
+                >
+
+                    <img
+                        src="/assets/Dashboard-assets/book.png"
+                        alt=""
+                        class="w-4 h-4"
+                    >
+
+                    <span>
+                        Quizzes
+                    </span>
+
+                </a>
+
+            </li>
+
+
+
+            <li>
+
+                <a
+                    href="#"
+                    class="flex items-center gap-3
+                    px-3 py-2 rounded-md
+                    text-gray-400
+                    hover:bg-purple-600
+                    hover:text-white
+                    transition
+                    text-sm"
+                >
+
+                    <img
+                        src="/assets/Dashboard-assets/events.png"
+                        alt=""
+                        class="w-4 h-4"
+                    >
+
+                    <span>
+                        Events
+                    </span>
+
+                </a>
+
+            </li>
+
+
+            <!-- Students -->
+
+            <li>
+
+                <a
+                    href="#"
+                    class="flex items-center gap-3
+                    px-3 py-2 rounded-md
+                    text-gray-400
+                    hover:bg-purple-600
+                    hover:text-white
+                    transition
+                    text-sm"
+                >
+
+                    <img
+                        src="/assets/Dashboard-assets/people.png"
+                        alt=""
+                        class="w-4 h-4"
+                    >
+
+                    <span>
+                        Students
+                    </span>
+
+                </a>
+
+            </li>
+
+
+            <!-- Manage -->
+
+            <li>
+                   <a
+                    href="#"
+                    class="flex items-center gap-3
+                    px-3 py-2 rounded-md
+                    text-gray-400
+                   hover:bg-purple-600
+                    hover:text-white
+                    transition
+                    text-sm"
+                >
+
+                    <img
+                        src="/assets/Dashboard-assets/setting.png"
+                        alt=""
+                        class="w-4 h-4"
+                    >
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </li>
+            
+
+        </ul>
+        <div class="flex gap-2  px-1 w-full">
+
+    <button
+        class="flex-1 h-8 ml-2
+               flex items-center justify-center
+               gap-1
+               border border-white/10
+               rounded-md mb-2
+               text-xs font-medium
+               text-white
+               hover:border-purple-600
+               hover:bg-white/5
+               transition"
+    >
+       
+        Log out
+    </button>
+
+
+    <button
+        class="flex-1 h-8 mb-2
+               flex items-center justify-center
+               gap-1 mr-2
+               border border-white/10
+               hover:border-purple-600
+               rounded-md
+               text-xs font-medium
+               text-white
+               hover:bg-white/5
+               transition"
+    >
+        <span class="text-sm">+</span>
+        Create Quiz
+    </button>
+
+</div>
+
+</div>
